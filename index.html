@@ -276,7 +276,7 @@
 
   <main class="site" id="mainSite">
     <header>
-      <div class="eyebrow">December · A little journey through us</div>
+      <div class="eyebrow">December · Egy kaland együtt!</div>
       <h1 id="pageTitle">A mi történetünk</h1>
       <p class="to-line" id="toLine">24 csoda az életünkből.</p>
       <p class="intro" id="introText">Egy kis emlék minden napra Karácsonyig. Kezd a kezdetnél, és gondolj vissza, hogyan jutottunk ide.</p>
@@ -290,15 +290,15 @@
     <div class="door-grid" id="doorGrid"></div>
 
     <div class="controls">
-      <button class="pill-button" id="calendarButton" type="button">＋ Add daily reminders to my calendar</button>
-      <button class="pill-button" id="resetButton" type="button">Reset opened doors</button>
+      <button class="pill-button" id="calendarButton" type="button">＋ Emlékeztető hozzáadása a naptáradhoz</button>
+      <button class="pill-button" id="resetButton" type="button">Az ajtók visszaállítása</button>
     </div>
-    <p class="note-under" id="calendarHint">Add a gentle reminder for each day, so no memory gets missed.</p>
+    <p class="note-under" id="calendarHint">Adj hozzá emlékeztetőt a naptáradhoz, hogy ne maradjon ki egy emlék sem.</p>
 
     <section id="next25">
-      <div class="next-kicker">Wait… there's one more door</div>
-      <div class="next-door"><button id="door25" type="button"><strong>25</strong><span>THE NEXT CHAPTER</span></button></div>
-      <p class="note-under">Some stories don't end on Christmas Eve.</p>
+      <div class="next-kicker">Várj... Van még egy ajtó</div>
+      <div class="next-door"><button id="door25" type="button"><strong>25</strong><span>A következő fejezet</span></button></div>
+      <p class="note-under">Mert a mi történetünk nem ér véget karácsonzkor.</p>
     </section>
 
     <section id="keepsake"></section>
@@ -308,7 +308,7 @@
     <button class="modal-close" id="closeMemory" type="button" aria-label="Close memory">×</button>
     <div class="modal-stage">
       <article class="memory-card" id="memoryCard">
-        <div class="birthday-heading">Happy Birthday, my love ♥</div>
+        <div class="birthday-heading">Boldog Születésnapot Szerelmem!</div>
         <div class="memory-day" id="memoryDay"></div>
         <div class="polaroid">
           <div class="photo-stage" id="photoStage">
@@ -331,7 +331,7 @@
   </section>
 
   <section id="montage" aria-label="Our story montage">
-    <button class="montage-skip" id="skipMontage" type="button">Skip montage</button>
+    <button class="montage-skip" id="skipMontage" type="button">Montage kihagyása</button>
     <div class="montage-stage" id="montageStage"></div>
     <div class="montage-progress"><span id="montageProgress"></span></div>
   </section>
@@ -363,16 +363,16 @@
       finaleDay: 24,
       montageSecondsPerPhoto: 1.65,
       nextChapter: {
-        title: "The next chapter",
-        label: "And the story continues",
-        note: "We've already made a thousand memories. I have a feeling the best ones are still waiting for us.",
-        emptyTile: "Still to come",
-        button: "See our whole story"
+        title: "A következő fejezet",
+        label: "És a történet folytatódik",
+        note: "Már készítettünk egy ezer emléket. Úgy érzem, a legjobbak még mindig várják a megjelenést.",
+        emptyTile: "Még mindig vár",
+        button: "Nézd meg a teljes történetünket"
       },
       keepsake: {
-        title: "Our Story",
-        intro: "Twenty-four little windows into the life we've built together. Whenever you want to remember, it will all be here.",
-        ending: "Look at everything that brought us here. And just think — we're not even close to the last page."
+        title: "A mi történetünk",
+        intro: "Húsz négy kis ablak azon életre, amit együtt építettünk. Amikor szeretnél emlékezni, itt lesz minden.",
+        ending: "Nézd meg mindent, ami ide hozott. És csak gondolj — még nem is a utolsó oldal."
       },
       reminders: {
         time: "08:00",               // Her local time
@@ -386,30 +386,30 @@
     /* Replace these placeholders with your real dates, titles and notes.
        Keep each note personal and true to your own story. */
     const DAYS = [
-      { date:"Approx. date", note:"2014." },
-      { date:"Approx. date", note:"2014" },
-      { date:"Approx. date", note:"2015" },
-      { date:"Approx. date", note:"2015" },
-      { date:"Approx. date", title:"A place that was ours", note:"Add your memory and your words here." },
-      { date:"Approx. date", title:"A day worth remembering", note:"Add your memory and your words here." },
-      { date:"Approx. date", title:"One of our stories", note:"Add your memory and your words here." },
-      { date:"Approx. date", title:"The little things", note:"Add your memory and your words here." },
-      { date:"Approx. date", title:"A favourite memory", note:"Add your memory and your words here." },
-      { date:"December 10", title:"Your birthday", note:"A birthday memory goes here. Make this one especially yours." },
-      { date:"Approx. date", title:"A new chapter", note:"Add your memory and your words here." },
-      { date:"Approx. date", title:"A promise", note:"Add your memory and your words here." },
-      { date:"Approx. date", title:"A celebration", note:"Add your memory and your words here." },
-      { date:"Approx. date", title:"A day together", note:"Add your memory and your words here." },
-      { date:"2023.09.05", title:"New York 2023", note:"Add your memory and your words here." },
-      { date:"Approx. date", title:"An adventure", note:"Add your memory and your words here." },
-      { date:"Approx. date", title:"A quiet favourite", note:"Add your memory and your words here." },
-      { date:"Approx. date", title:"Growing together", note:"Add your memory and your words here." },
-      { date:"Approx. date", title:"A little tradition", note:"Add your memory and your words here." },
-      { date:"Approx. date", title:"A home together", note:"Add your memory and your words here." },
-      { date:"Approx. date", title:"A proud moment", note:"Add your memory and your words here." },
-      { date:"Approx. date", title:"Through it all", note:"Add your memory and your words here." },
-      { date:"Approx. date", title:"Where we are today", note:"Add your memory and your words here." },
-      { date:"December 24", title:"The story so far", note:"Your final memory and message go here." }
+      { date:"2014", note:"2014." },
+      { date:"2014", note:"2014" },
+      { date:"2015", note:"2015" },
+      { date:"2015", note:"2015" },
+      { date:"2016", title:"A place that was ours", note:"Add your memory and your words here." },
+      { date:"2016", title:"A day worth remembering", note:"Add your memory and your words here." },
+      { date:"2017", title:"One of our stories", note:"Add your memory and your words here." },
+      { date:"2017", title:"The little things", note:"Add your memory and your words here." },
+      { date:"2018", title:"A favourite memory", note:"Add your memory and your words here." },
+      { date:"2018", title:"Your birthday", note:"A birthday memory goes here. Make this one especially yours." },
+      { date:"2018", title:"A new chapter", note:"Add your memory and your words here." },
+      { date:"2018", title:"A promise", note:"Add your memory and your words here." },
+      { date:"2018", title:"A celebration", note:"Add your memory and your words here." },
+      { date:"2018", title:"A day together", note:"Add your memory and your words here." },
+      { date:"2019", title:"New York 2023", note:"Add your memory and your words here." },
+      { date:"2019", title:"An adventure", note:"Add your memory and your words here." },
+      { date:"2020", title:"A quiet favourite", note:"Add your memory and your words here." },
+      { date:"2020", title:"Growing together", note:"Add your memory and your words here." },
+      { date:"2021", title:"A little tradition", note:"Add your memory and your words here." },
+      { date:"2021", title:"A home together", note:"Add your memory and your words here." },
+      { date:"2022", title:"A proud moment", note:"Add your memory and your words here." },
+      { date:"A2022", title:"Through it all", note:"Add your memory and your words here." },
+      { date:"2026", title:"Where we are today", note:"Add your memory and your words here." },
+      { date:"2025", title:"The story so far", note:"Your final memory and message go here." }
     ];
 
     const $ = (selector) => document.querySelector(selector);
@@ -500,7 +500,7 @@
       const knob = document.createElement("span"); knob.className = "knob";
       const keyhole = document.createElement("span"); keyhole.className = "keyhole";
       const label = document.createElement("span"); label.className = "door-label";
-      label.textContent = day === CONFIG.birthdayDay ? CONFIG.birthdayLabel : (day === 25 ? "The next chapter" : "A memory");
+      label.textContent = day === CONFIG.birthdayDay ? CONFIG.birthdayLabel : (day === 25 ? "The next chapter" : "Az ajtó mögött egy emlék vár");
       door.append(panels,h1,h2,wreath,knob,keyhole,label);
       const locked = !isUnlocked(day);
       if (locked) {
@@ -551,7 +551,7 @@
     function updateProgress() {
       const count = [...opened].filter(d => d >= 1 && d <= 24).length;
       $("#progressFill").style.width = `${count / 24 * 100}%`;
-      $("#progressLabel").textContent = `${count} of 24 memories opened`;
+      $("#progressLabel").textContent = `${count} of 24 emlék kinyitva`;
     }
 
     function showMemory(day) {
@@ -559,7 +559,7 @@
       const item = DAYS[day - 1];
       const card = $("#memoryCard");
       card.classList.toggle("birthday", day === CONFIG.birthdayDay);
-      $("#memoryDay").textContent = `Day ${day} · ${day === CONFIG.birthdayDay ? "A birthday just for you" : "A page from our story"}`;
+      $("#memoryDay").textContent = `Day ${day} · ${day === CONFIG.birthdayDay ? "A birthday just for you" : "Az ajtó mögött egy emlék vár"}`;
       $("#memoryDate").textContent = item.date || "";
       $("#memoryTitle").textContent = item.title || "";
       $("#memoryNote").textContent = item.note || "";
